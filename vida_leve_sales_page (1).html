@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vida Leve — Emagreça com Saúde e Hábitos Sustentáveis</title>
+  <meta name="description" content="Descubra como emagrecer com saúde, construir hábitos sustentáveis e organizar sua alimentação sem dietas restritivas com o ebook Vida Leve.">
+  <meta name="keywords" content="emagrecer com saúde, emagrecimento saudável, hábitos saudáveis, alimentação equilibrada, vida leve">
+  <meta name="author" content="Vida Leve">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Vida Leve — Emagreça com Saúde e Hábitos Sustentáveis">
+  <meta property="og:description" content="Conheça um caminho mais leve e possível para organizar sua alimentação, cuidar do corpo e construir hábitos que façam sentido para a sua rotina.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="[INSERIR URL DA IMAGEM OG]">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ═══════════════════════════════════════════════════
+       RESET & BASE
+    ═══════════════════════════════════════════════════ */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: #2d3436;
+      background: #ffffff;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ═══════════════════════════════════════════════════
+       COLORS & VARIABLES
+    ═══════════════════════════════════════════════════ */
+    :root {
+      --green-900: #1B5E20;
+      --green-700: #2E7D32;
+      --green-500: #4CAF50;
+      --green-300: #81C784;
+      --green-100: #C8E6C9;
+      --green-50:  #E8F5E9;
+      --cream:     #FFF8F0;
+      --cream-100: #FFF3E0;
+      --coral:     #FF7043;
+      --coral-hover: #F4511E;
+      --white:     #FFFFFF;
+      --gray-50:   #FAFAFA;
+      --gray-100:  #F5F5F5;
+      --gray-200:  #EEEEEE;
+      --gray-600:  #757575;
+      --gray-800:  #424242;
+      --text:      #2d3436;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 8px 30px rgba(0,0,0,0.12);
+      --radius:    12px;
+      --radius-lg: 20px;
+      --max-w:     1200px;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       UTILITIES
+    ═══════════════════════════════════════════════════ */
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+    .section { padding: 80px 0; }
+    .section-alt { background: var(--green-50); }
+    .section-cream { background: var(--cream); }
+    .text-center { text-align: center; }
+    .grid { display: grid; gap: 24px; }
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .items-center { align-items: center; }
+    .justify-center { justify-content: center; }
+    .gap-16 { gap: 16px; }
+    .gap-24 { gap: 24px; }
+    .gap-32 { gap: 32px; }
+    .gap-48 { gap: 48px; }
+
+    /* ═══════════════════════════════════════════════════
+       TYPOGRAPHY
+    ═══════════════════════════════════════════════════ */
+    h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: var(--green-900); line-height: 1.2; }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 700; }
+    h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); font-weight: 600; margin-bottom: 16px; }
+    h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); font-weight: 600; }
+    h4 { font-size: 1.1rem; font-weight: 600; }
+    p { margin-bottom: 16px; color: var(--gray-800); }
+    .subtitle { font-family: 'DM Sans', sans-serif; font-size: clamp(1rem, 2vw, 1.25rem); color: var(--gray-600); line-height: 1.7; }
+    .label { font-family: 'DM Sans', sans-serif; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--green-500); }
+    .highlight { color: var(--green-700); font-weight: 600; }
+
+    /* ═══════════════════════════════════════════════════
+       NAVBAR
+    ═══════════════════════════════════════════════════ */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--gray-200);
+      transition: box-shadow 0.3s;
+    }
+    .navbar.scrolled { box-shadow: var(--shadow-md); }
+    .navbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      max-width: var(--max-w); margin: 0 auto; padding: 12px 24px;
+    }
+    .nav-brand {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700; font-size: 1.3rem; color: var(--green-700);
+    }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a {
+      font-size: 0.9rem; font-weight: 500; color: var(--gray-600);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--green-700); }
+    .nav-cta {
+      background: var(--coral); color: #fff !important; padding: 8px 20px;
+      border-radius: 8px; font-weight: 600; font-size: 0.85rem;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--coral-hover); }
+    .nav-mobile-toggle {
+      display: none; background: none; border: none; cursor: pointer;
+      width: 32px; height: 32px; position: relative;
+    }
+    .nav-mobile-toggle span,
+    .nav-mobile-toggle span::before,
+    .nav-mobile-toggle span::after {
+      display: block; width: 24px; height: 2px;
+      background: var(--gray-800); border-radius: 2px;
+      position: absolute; transition: 0.3s;
+    }
+    .nav-mobile-toggle span { top: 50%; left: 50%; transform: translate(-50%, -50%); }
+    .nav-mobile-toggle span::before { content: ''; top: -7px; left: 0; }
+    .nav-mobile-toggle span::after { content: ''; top: 7px; left: 0; }
+    .nav-mobile-toggle.open span { background: transparent; }
+    .nav-mobile-toggle.open span::before { top: 0; transform: rotate(45deg); }
+    .nav-mobile-toggle.open span::after { top: 0; transform: rotate(-45deg); }
+    .nav-mobile-menu {
+      display: none; position: fixed; top: 60px; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.98); z-index: 999;
+      flex-direction: column; align-items: center; padding-top: 40px; gap: 24px;
+    }
+    .nav-mobile-menu.open { display: flex; }
+    .nav-mobile-menu a {
+      font-size: 1.1rem; font-weight: 500; color: var(--gray-800);
+    }
+
+    /* ═══════════════════════════════════════════════════
+       BUTTONS
+    ═══════════════════════════════════════════════════ */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700; font-size: 1rem;
+      padding: 16px 36px; border-radius: 12px; border: none;
+      cursor: pointer; transition: all 0.3s; text-align: center;
+      letter-spacing: 0.3px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--coral), var(--coral-hover));
+      color: #fff; box-shadow: 0 4px 15px rgba(255,112,67,0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(255,112,67,0.45);
+    }
+    .btn-secondary {
+      background: var(--green-500); color: #fff;
+      box-shadow: 0 4px 15px rgba(76,175,80,0.3);
+    }
+    .btn-secondary:hover {
+      background: var(--green-700); transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(46,125,50,0.35);
+    }
+    .btn-outline {
+      background: transparent; color: var(--green-700);
+      border: 2px solid var(--green-500);
+    }
+    .btn-outline:hover { background: var(--green-50); }
+    .btn-small { padding: 10px 20px; font-size: 0.85rem; border-radius: 8px; }
+    .btn-block { width: 100%; max-width: 400px; }
+    .btn-text {
+      display: block; margin-top: 10px; font-size: 0.8rem;
+      color: var(--gray-600); font-weight: 400;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       HERO
+    ═══════════════════════════════════════════════════ */
+    .hero {
+      padding: 140px 0 80px;
+      background: linear-gradient(170deg, var(--green-50) 0%, var(--white) 40%, var(--cream) 100%);
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; top: -100px; right: -100px;
+      width: 400px; height: 400px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(76,175,80,0.08) 0%, transparent 70%);
+    }
+    .hero::after {
+      content: ''; position: absolute; bottom: -80px; left: -80px;
+      width: 350px; height: 350px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,112,67,0.06) 0%, transparent 70%);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+      align-items: center; position: relative; z-index: 1;
+    }
+    .hero-content { max-width: 560px; }
+    .hero-content .label { margin-bottom: 16px; display: block; }
+    .hero-content h1 { margin-bottom: 20px; }
+    .hero-content .subtitle { margin-bottom: 32px; }
+    .hero-visual {
+      position: relative; display: flex; justify-content: center;
+    }
+    .hero-mockup {
+      width: 100%; max-width: 480px; border-radius: var(--radius-lg);
+      overflow: hidden; box-shadow: var(--shadow-lg);
+    }
+    .hero-mockup img { width: 100%; }
+    .hero-badges {
+      display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--white); padding: 6px 14px; border-radius: 20px;
+      font-size: 0.8rem; font-weight: 500; color: var(--green-700);
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-badge svg { width: 16px; height: 16px; }
+
+    /* ═══════════════════════════════════════════════════
+       PROBLEM SECTION
+    ═══════════════════════════════════════════════════ */
+    .problem-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start;
+    }
+    .problem-items { display: flex; flex-direction: column; gap: 16px; }
+    .problem-item {
+      display: flex; gap: 14px; align-items: flex-start;
+      padding: 16px 20px; border-radius: var(--radius);
+      background: var(--white); box-shadow: var(--shadow-sm);
+      border-left: 4px solid var(--coral);
+    }
+    .problem-item-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: var(--cream-100); display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0;
+    }
+    .problem-item-icon svg { width: 20px; height: 20px; stroke: var(--coral); }
+    .problem-item-text { font-size: 0.95rem; color: var(--gray-800); line-height: 1.6; }
+    .problem-visual {
+      display: flex; align-items: center; justify-content: center;
+    }
+    .problem-transition {
+      margin-top: 48px; padding: 32px; border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, var(--green-50), var(--cream));
+      border: 1px solid var(--green-100);
+    }
+    .problem-transition p {
+      font-size: 1.1rem; color: var(--green-900); line-height: 1.7;
+      margin-bottom: 0;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       SOLUTION / PILLARS
+    ═══════════════════════════════════════════════════ */
+    .pillars-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
+    }
+    .pillar-card {
+      background: var(--white); padding: 40px 32px; border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md); text-align: center;
+      border-top: 4px solid var(--green-500);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .pillar-card:hover {
+      transform: translateY(-4px); box-shadow: var(--shadow-lg);
+    }
+    .pillar-icon {
+      width: 72px; height: 72px; margin: 0 auto 20px; border-radius: 20px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2rem;
+    }
+    .pillar-icon-1 { background: var(--green-50); color: var(--green-700); }
+    .pillar-icon-2 { background: var(--cream-100); color: var(--coral); }
+    .pillar-icon-3 { background: #E3F2FD; color: #1565C0; }
+    .pillar-card h3 { margin-bottom: 12px; }
+    .pillar-card p { font-size: 0.95rem; color: var(--gray-600); margin-bottom: 0; }
+
+    /* ═══════════════════════════════════════════════════
+       BENEFITS
+    ═══════════════════════════════════════════════════ */
+    .benefits-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+    }
+    .benefit-card {
+      display: flex; gap: 16px; align-items: flex-start;
+      padding: 24px; border-radius: var(--radius); background: var(--white);
+      box-shadow: var(--shadow-sm); transition: box-shadow 0.3s;
+    }
+    .benefit-card:hover { box-shadow: var(--shadow-md); }
+    .benefit-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: var(--green-50); display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0;
+    }
+    .benefit-icon svg { width: 22px; height: 22px; stroke: var(--green-700); }
+    .benefit-text h4 { margin-bottom: 4px; color: var(--green-900); }
+    .benefit-text p { font-size: 0.9rem; color: var(--gray-600); margin-bottom: 0; }
+
+    /* ═══════════════════════════════════════════════════
+       MODULES / CONTENT
+    ═══════════════════════════════════════════════════ */
+    .modules-grid { display: flex; flex-direction: column; gap: 16px; }
+    .module-card {
+      background: var(--white); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-200);
+      transition: box-shadow 0.3s;
+    }
+    .module-card:hover { box-shadow: var(--shadow-md); }
+    .module-header {
+      display: flex; align-items: center; gap: 16px;
+      padding: 20px 24px; cursor: pointer;
+    }
+    .module-number {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--green-500), var(--green-700));
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; font-size: 1rem; flex-shrink: 0;
+    }
+    .module-header h3 { flex: 1; margin-bottom: 0; }
+    .module-toggle {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--green-50); display: flex; align-items: center;
+      justify-content: center; transition: transform 0.3s; flex-shrink: 0;
+    }
+    .module-toggle svg {
+      width: 18px; height: 18px; stroke: var(--green-700);
+      transition: transform 0.3s;
+    }
+    .module-card.open .module-toggle svg { transform: rotate(180deg); }
+    .module-body {
+      max-height: 0; overflow: hidden; transition: max-height 0.4s ease;
+    }
+    .module-card.open .module-body { max-height: 200px; }
+    .module-body-inner {
+      padding: 0 24px 20px 84px; font-size: 0.95rem;
+      color: var(--gray-600); line-height: 1.7;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       FOR WHO / NOT FOR WHO
+    ═══════════════════════════════════════════════════ */
+    .forwho-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 32px;
+    }
+    .forwho-card {
+      padding: 36px 32px; border-radius: var(--radius-lg); 
+    }
+    .forwho-yes {
+      background: var(--green-50); border: 2px solid var(--green-300);
+    }
+    .forwho-no {
+      background: var(--gray-50); border: 2px solid var(--gray-200);
+    }
+    .forwho-card h3 { margin-bottom: 20px; font-size: 1.3rem; }
+    .forwho-yes h3 { color: var(--green-700); }
+    .forwho-no h3 { color: var(--gray-600); }
+    .forwho-list { display: flex; flex-direction: column; gap: 14px; }
+    .forwho-item {
+      display: flex; gap: 12px; align-items: flex-start;
+      font-size: 0.95rem; line-height: 1.6;
+    }
+    .forwho-icon {
+      width: 24px; height: 24px; flex-shrink: 0; margin-top: 2px;
+    }
+    .forwho-yes .forwho-icon svg { stroke: var(--green-500); }
+    .forwho-no .forwho-icon svg { stroke: var(--gray-600); }
+
+    /* ═══════════════════════════════════════════════════
+       OFFER
+    ═══════════════════════════════════════════════════ */
+    .offer-box {
+      background: var(--white); padding: 48px; border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg); border: 2px solid var(--green-300);
+      max-width: 700px; margin: 0 auto; text-align: center;
+    }
+    .offer-includes {
+      text-align: left; margin: 24px 0; padding: 0;
+    }
+    .offer-includes li {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 10px 0; font-size: 0.95rem; border-bottom: 1px solid var(--gray-100);
+    }
+    .offer-includes li:last-child { border-bottom: none; }
+    .offer-includes svg {
+      width: 20px; height: 20px; stroke: var(--green-500); flex-shrink: 0; margin-top: 2px;
+    }
+    .offer-price {
+      margin: 32px 0 16px;
+    }
+    .offer-price-label {
+      font-size: 0.9rem; color: var(--gray-600); margin-bottom: 4px;
+    }
+    .offer-price-value {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem; font-weight: 700; color: var(--green-900);
+    }
+    .offer-price-installments {
+      font-size: 0.9rem; color: var(--gray-600); margin-top: 4px;
+    }
+    /* ═══════════════════════════════════════════════════
+       FAQ
+    ═══════════════════════════════════════════════════ */
+    .faq-list { display: flex; flex-direction: column; gap: 12px; max-width: 800px; margin: 0 auto; }
+    .faq-item {
+      background: var(--white); border-radius: var(--radius);
+      border: 1px solid var(--gray-200); overflow: hidden;
+    }
+    .faq-question {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 24px; cursor: pointer; font-weight: 600;
+      font-size: 0.95rem; color: var(--green-900); gap: 12px;
+    }
+    .faq-question:hover { background: var(--green-50); }
+    .faq-question svg {
+      width: 18px; height: 18px; stroke: var(--green-700); flex-shrink: 0;
+      transition: transform 0.3s;
+    }
+    .faq-item.open .faq-question svg { transform: rotate(180deg); }
+    .faq-answer {
+      max-height: 0; overflow: hidden; transition: max-height 0.4s ease;
+    }
+    .faq-item.open .faq-answer { max-height: 200px; }
+    .faq-answer-inner {
+      padding: 0 24px 18px; font-size: 0.9rem;
+      color: var(--gray-600); line-height: 1.7;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       FINAL CTA
+    ═══════════════════════════════════════════════════ */
+    .final-cta {
+      padding: 80px 0;
+      background: linear-gradient(170deg, var(--green-900) 0%, var(--green-700) 100%);
+      color: #fff; text-align: center;
+    }
+    .final-cta h2 { color: #fff; margin-bottom: 12px; }
+    .final-cta .subtitle { color: rgba(255,255,255,0.8); }
+    .final-cta .btn-primary {
+      margin-top: 32px; font-size: 1.1rem; padding: 18px 48px;
+    }
+    .final-cta-trust {
+      margin-top: 20px; display: flex; gap: 24px; justify-content: center;
+      flex-wrap: wrap; font-size: 0.8rem; color: rgba(255,255,255,0.6);
+    }
+    .final-cta-trust span {
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════════════ */
+    .footer {
+      padding: 48px 0 32px; background: var(--gray-800); color: rgba(255,255,255,0.7);
+    }
+    .footer-inner {
+      text-align: center;
+      max-width: 800px; margin: 0 auto;
+    }
+    .footer-disclaimer {
+      margin-top: 32px; padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.75rem; line-height: 1.7;
+      color: rgba(255,255,255,0.45); text-align: center;
+      max-width: 700px; margin-left: auto; margin-right: auto;
+    }
+    .footer-brand {
+      font-family: 'Playfair Display', serif; font-size: 1.2rem;
+      font-weight: 600; color: #fff; margin-bottom: 12px;
+    }
+    .footer-copy {
+      text-align: center; font-size: 0.8rem;
+      color: rgba(255,255,255,0.4); margin-top: 24px;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       ANIMATIONS
+    ═══════════════════════════════════════════════════ */
+    .fade-in {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ═══════════════════════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero-content { max-width: 100%; margin: 0 auto; }
+      .hero-visual { margin-top: 32px; }
+      .hero-badges { justify-content: center; }
+      .pillars-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .section { padding: 56px 0; }
+      .hero { padding: 100px 0 56px; }
+      .nav-links { display: none; }
+      .nav-mobile-toggle { display: block; }
+      .problem-grid { grid-template-columns: 1fr; }
+      .benefits-grid { grid-template-columns: 1fr; }
+      .forwho-grid { grid-template-columns: 1fr; }
+      .offer-box { padding: 32px 20px; }
+      .footer-inner { grid-template-columns: 1fr; text-align: center; }
+      .btn-block { max-width: 100%; }
+    }
+    @media (max-width: 480px) {
+      .hero-content h1 { font-size: 1.8rem; }
+      .pillar-card { padding: 28px 20px; }
+      .offer-price-value { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="nav-brand">🌿 Vida Leve</a>
+      <div class="nav-links">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#faq">FAQ</a>
+        <a href="#oferta" class="nav-cta">Quero Começar</a>
+      </div>
+      <button class="nav-mobile-toggle" id="navToggle" aria-label="Menu">
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile-menu" id="navMobileMenu">
+    <a href="#beneficios">Benefícios</a>
+    <a href="#conteudo">Conteúdo</a>
+    <a href="#oferta">Oferta</a>
+    <a href="#faq">FAQ</a>
+    <a href="#oferta" class="btn btn-primary btn-small" style="color:#fff">Quero Começar</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════
+       1. HERO
+  ═══════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content fade-in">
+          <span class="label">✦ Ebook Vida Leve</span>
+          <h1>Emagreça com saúde e transforme seus hábitos sem viver de dietas restritivas</h1>
+          <p class="subtitle">Conheça um caminho mais leve e possível para organizar sua alimentação, cuidar do corpo e construir hábitos que façam sentido para a sua rotina.</p>
+          <a href="https://pay.kiwify.com.br/7NhGrzQ" class="btn btn-primary btn-block">QUERO COMEÇAR MINHA VIDA LEVE</a>
+          <span class="btn-text">Acesso imediato ao conteúdo após a confirmação da inscrição.</span>
+          <div class="hero-badges">
+            <span class="hero-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+              7 Módulos
+            </span>
+            <span class="hero-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              Acesso Vitalício
+            </span>
+            <span class="hero-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+              100% Online
+            </span>
+          </div>
+        </div>
+        <div class="hero-visual fade-in">
+          <div class="hero-mockup">
+            <img src="https://cdn.oreateai.com/aiimage/upload/c96942809f246f4379f6ba92/b1cef2a4fe5996910f380b0a67be3407.png" alt="Vida Leve — Ebook de Emagrecimento">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       2. PROBLEM / IDENTIFICATION
+  ═══════════════════════════════════════════════════ -->
+  <section class="section" id="problema">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="label">Você não está sozinho(a)</span>
+        <h2>Você sente que emagrecer virou uma batalha?</h2>
+        <p class="subtitle" style="max-width:600px;margin:0 auto 40px;">Muitas pessoas vivem esse ciclo de tentativa e frustração. Veja se você se identifica com alguma dessas situações:</p>
+      </div>
+      <div class="problem-grid">
+        <div class="problem-items fade-in">
+          <div class="problem-item">
+            <div class="problem-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="10"/></svg>
+            </div>
+            <p class="problem-item-text">Começar uma dieta com muita motivação e desistir depois de poucos dias, sentindo que falhou de novo.</p>
+          </div>
+          <div class="problem-item">
+            <div class="problem-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 9v2m0 4h.01"/><circle cx="12" cy="12" r="10"/></svg>
+            </div>
+            <p class="problem-item-text">Sentir culpa após comer algo fora do planejado, como se um deslize anulasse todo o esforço.</p>
+          </div>
+          <div class="problem-item">
+            <div class="problem-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 3h18v18H3z"/><path d="M9 3v18"/></svg>
+            </div>
+            <p class="problem-item-text">Não saber como preparar refeições equilibradas que sejam saborosas e sustentáveis no dia a dia.</p>
+          </div>
+        </div>
+        <div class="problem-items fade-in">
+          <div class="problem-item">
+            <div class="problem-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <p class="problem-item-text">Ter dificuldade para conciliar saúde com uma rotina corrida, entre trabalho, casa e compromissos.</p>
+          </div>
+          <div class="problem-item">
+            <div class="problem-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 12h16"/></svg>
+            </div>
+            <p class="problem-item-text">Recuperar o peso depois de estratégias muito restritivas, entrando no temido efeito sanfona.</p>
+          </div>
+          <div class="problem-item">
+            <div class="problem-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 15s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg>
+            </div>
+            <p class="problem-item-text">Sentir que precisa escolher entre cuidar da saúde e aproveitar a vida — como se fossem inimigas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="problem-transition fade-in">
+        <p><strong>O problema pode não ser falta de força de vontade</strong>, mas um método difícil demais para ser mantido. O <strong>Vida Leve</strong> apresenta uma abordagem mais prática, equilibrada e compatível com a vida real.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       3. SOLUTION / PILLARS
+  ═══════════════════════════════════════════════════ -->
+  <section class="section section-alt" id="solucao">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="label">A abordagem Vida Leve</span>
+        <h2>Conheça o Vida Leve — Seu Guia de Emagrecimento</h2>
+        <p class="subtitle" style="max-width:650px;margin:0 auto 48px;">O ebook ajuda você a compreender os fundamentos de uma rotina saudável e a transformar esse conhecimento em ações simples que pode manter. Tudo baseado em três pilares:</p>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar-card fade-in">
+          <div class="pillar-icon pillar-icon-1">🥗</div>
+          <h3>Alimentação equilibrada</h3>
+          <p>Sem radicalismos ou dietas extremas. Aprenda a montar refeições completas, saborosas e que façam sentido para o seu dia a dia.</p>
+        </div>
+        <div class="pillar-card fade-in">
+          <div class="pillar-icon pillar-icon-2">🏃‍♀️</div>
+          <h3>Movimento adaptado</h3>
+          <p>Não é preciso virar atleta. Descubra formas de incluir movimento na rotina de maneira gradual, segura e compatível com a sua realidade.</p>
+        </div>
+        <div class="pillar-card fade-in">
+          <div class="pillar-icon pillar-icon-3">🌱</div>
+          <h3>Hábitos sustentáveis</h3>
+          <p>Pequenas mudanças consistentes constroem resultados duradouros. Construa hábitos que você consiga manter mês após mês.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       4. BENEFITS
+  ═══════════════════════════════════════════════════ -->
+  <section class="section" id="beneficios">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="label">O que você pode desenvolver</span>
+        <h2>O que você poderá desenvolver com o Vida Leve</h2>
+        <p class="subtitle" style="max-width:600px;margin:0 auto 40px;">Resultados variam de pessoa para pessoa e dependem da constância e das condições individuais. Veja o que o ebook pode te ajudar a construir:</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h4>Mais clareza nas escolhas alimentares</h4>
+            <p>Entenda o que compõe uma refeição equilibrada e aprenda a fazer escolhas com mais consciência.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h4>Melhor organização das refeições</h4>
+            <p>Planeje sua semana com mais tranquilidade, sem precisar de horas na cozinha ou receitas complicadas.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h4>Estratégias para obstáculos do dia a dia</h4>
+            <p>Identifique barreiras comuns e crie alternativas práticas para momentos difíceis.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h4>Relação mais equilibrada com a alimentação</h4>
+            <p>Redescubra o prazer de comer sem culpa, sem restrições extremas e sem medo.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h4>Hábitos compatíveis com o longo prazo</h4>
+            <p>Construa uma rotina que você consiga manter — não por semanas, mas por toda a vida.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h4>Mais confiança e autonomia</h4>
+            <p>Saia da dependência de dietas prontas e passe a tomar decisões com segurança e independência.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h4>Rotina de movimento realista e prazerosa</h4>
+            <p>Inclua atividade física na sua vida de forma gradual, sem pressão e sem comparações.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-in">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h4>Consciência sobre fome e saciedade</h4>
+            <p>Aprenda a reconhecer os sinais do seu corpo e a diferenciar fome real de emoção.</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:40px">
+        <a href="https://pay.kiwify.com.br/7NhGrzQ" class="btn btn-primary">QUERO COMEÇAR MINHA VIDA LEVE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       5. CONTENT / MODULES
+  ═══════════════════════════════════════════════════ -->
+  <section class="section section-cream" id="conteudo">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="label">Conteúdo completo</span>
+        <h2>O seu caminho para uma vida mais leve</h2>
+        <p class="subtitle" style="max-width:550px;margin:0 auto 40px;">São 7 módulos progressivos, pensados para você construir mudanças de dentro para fora, no seu ritmo.</p>
+      </div>
+      <div class="modules-grid">
+        <div class="module-card open fade-in">
+          <div class="module-header" onclick="toggleModule(this)">
+            <div class="module-number">1</div>
+            <h3>Começando com equilíbrio</h3>
+            <div class="module-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="module-body" style="max-height:200px">
+            <div class="module-body-inner">Entendimento dos seus objetivos, expectativas realistas e preparação da rotina para que as mudanças façam sentido desde o primeiro dia.</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-header" onclick="toggleModule(this)">
+            <div class="module-number">2</div>
+            <h3>Alimentação saudável na prática</h3>
+            <div class="module-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="module-body">
+            <div class="module-body-inner">Princípios para montar refeições equilibradas sem depender de dietas extremas, com exemplos práticos e orientações acessíveis.</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-header" onclick="toggleModule(this)">
+            <div class="module-number">3</div>
+            <h3>Planejamento e organização</h3>
+            <div class="module-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="module-body">
+            <div class="module-body-inner">Como planejar compras, refeições e escolhas para uma rotina corrida. Estratégias para economizar tempo e evitar decisões por impulso.</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-header" onclick="toggleModule(this)">
+            <div class="module-number">4</div>
+            <h3>Fome, saciedade e comportamento</h3>
+            <div class="module-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="module-body">
+            <div class="module-body-inner">Como reconhecer sinais do corpo, identificar padrões alimentares e desenvolver mais consciência sobre fome física e emocional.</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-header" onclick="toggleModule(this)">
+            <div class="module-number">5</div>
+            <h3>Movimento possível</h3>
+            <div class="module-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="module-body">
+            <div class="module-body-inner">Estratégias para incluir atividade física de forma gradual e segura, adaptadas à realidade e aos limites de cada pessoa.</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-header" onclick="toggleModule(this)">
+            <div class="module-number">6</div>
+            <h3>Constância sem perfeccionismo</h3>
+            <div class="module-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="module-body">
+            <div class="module-body-inner">Como lidar com imprevistos, recaídas e momentos de desmotivação sem abandonar o processo. O progresso não precisa ser perfeito.</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-header" onclick="toggleModule(this)">
+            <div class="module-number">7</div>
+            <h3>Mantendo os novos hábitos</h3>
+            <div class="module-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="module-body">
+            <div class="module-body-inner">Práticas para sustentar mudanças a longo prazo e continuar evoluindo, mesmo após os primeiros resultados.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       6. FOR WHO / NOT FOR WHO
+  ═══════════════════════════════════════════════════ -->
+  <section class="section" id="para-quem">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="label">É para você?</span>
+        <h2>Para quem é o Vida Leve</h2>
+      </div>
+      <div class="forwho-grid">
+        <div class="forwho-card forwho-yes fade-in">
+          <h3>✅ Este ebook é para você que:</h3>
+          <ul class="forwho-list">
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg></div>
+              <span>Deseja adotar hábitos mais saudáveis de forma gradual e realista</span>
+            </li>
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg></div>
+              <span>Busca uma abordagem que respeite seu ritmo e sua rotina</span>
+            </li>
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg></div>
+              <span>Está disposto(a) a aplicar pequenas mudanças consistentes no dia a dia</span>
+            </li>
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg></div>
+              <span>Quer desenvolver mais autonomia para cuidar da própria saúde</span>
+            </li>
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg></div>
+              <span>Entende que resultados consistentes exigem tempo e constância</span>
+            </li>
+          </ul>
+        </div>
+        <div class="forwho-card forwho-no fade-in">
+          <h3>❌ Este ebook não é para você que:</h3>
+          <ul class="forwho-list">
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div>
+              <span>Procura uma fórmula milagrosa ou resultado sem esforço</span>
+            </li>
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div>
+              <span>Espera emagrecer sem mudar nenhum hábito</span>
+            </li>
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div>
+              <span>Deseja resultados garantidos ou imediatos</span>
+            </li>
+            <li class="forwho-item">
+              <div class="forwho-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div>
+              <span>Procura substituir acompanhamento médico ou nutricional individualizado</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ═══════════════════════════════════════════════════
+       8. OFFER
+  ═══════════════════════════════════════════════════ -->
+  <section class="section section-alt" id="oferta">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="label">Oferta especial</span>
+        <h2>Comece hoje a construir uma rotina mais leve</h2>
+      </div>
+      <div class="offer-box fade-in">
+        <div class="text-center" style="margin-bottom:8px">
+          <span class="label">O que está incluso</span>
+        </div>
+        <ul class="offer-includes">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg>
+            <span><strong>Ebook completo</strong> — 7 módulos do equilíbrio inicial à manutenção de hábitos</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg>
+            <span><strong>Acesso imediato</strong> — comece assim que confirmar a compra</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg>
+            <span><strong>Acesso vitalício</strong> — leia e revise no seu ritmo</span>
+          </li>
+        </ul>
+        <div class="offer-price">
+          <div class="offer-price-label">Investimento único</div>
+          <div class="offer-price-value">R$ 37,00</div>
+          <div class="offer-price-installments">ou 4x de R$ 10,07 sem juros</div>
+        </div>
+        <div style="margin-top:12px;display:flex;align-items:center;gap:8px;font-size:0.85rem;color:var(--gray-600)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;color:var(--green-600);flex-shrink:0"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          Compra 100% segura
+          <span style="margin:0 6px;color:var(--gray-400)">·</span>
+          Formas de pagamento: cartão de crédito e Pix
+        </div>
+        <a href="https://pay.kiwify.com.br/7NhGrzQ" class="btn btn-primary" style="margin-top:24px;font-size:1.1rem;padding:18px 48px">QUERO ENTRAR NO VIDA LEVE</a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       FAQ
+  ═══════════════════════════════════════════════════ -->
+  <section class="section section-cream" id="faq">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="label">Dúvidas frequentes</span>
+        <h2>Perguntas Frequentes</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open fade-in">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Como receberei acesso ao ebook?</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer" style="max-height:200px">
+            <div class="faq-answer-inner">Após a confirmação da inscrição, você receberá um e-mail com os dados de acesso à plataforma. O conteúdo fica disponível imediatamente, para você começar quando quiser.</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Por quanto tempo terei acesso?</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Você tem acesso vitalício! Assim que confirmar a compra, o ebook fica disponível para sempre — leia no seu ritmo, quantas vezes quiser.</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Preciso seguir uma dieta específica?</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Não. O Vida Leve não defende nenhuma dieta restritiva. Você aprenderá princípios para montar refeições equilibradas que se adaptem à sua rotina e preferências.</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>O ebook inclui acompanhamento individual?</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Não. O Vida Leve é um ebook de caráter educacional. Não substitui acompanhamento individual de nutricionista, médico, psicólogo ou profissional de educação física.</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Posso ler pelo celular?</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Sim! O ebook é 100% digital e pode ser acessado em computadores, tablets e celulares, a qualquer momento.</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Quais são as formas de pagamento?</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Cartão de crédito e Pix.</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>O ebook substitui acompanhamento profissional?</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Não. O Vida Leve tem caráter educacional e informativo. Ele não substitui avaliação, diagnóstico, tratamento ou acompanhamento de médico, nutricionista, psicólogo ou profissional de educação física.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       13. FINAL CTA
+  ═══════════════════════════════════════════════════ -->
+  <section class="final-cta" id="cta-final">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span style="font-family:'DM Sans',sans-serif;font-size:0.8rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.5);display:block;margin-bottom:12px">O próximo passo é seu</span>
+        <h2>Uma vida mais leve começa com escolhas que você consegue manter</h2>
+        <p class="subtitle">Você não precisa transformar toda a sua rotina de uma só vez. O Vida Leve foi criado para ajudar você a avançar com mais consciência, equilíbrio e constância.</p>
+        <a href="https://pay.kiwify.com.br/7NhGrzQ" class="btn btn-primary" style="font-size:1.1rem;padding:20px 52px">QUERO DAR O PRIMEIRO PASSO</a>
+        <div class="final-cta-trust">
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Compra segura
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Dados protegidos
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+            Transparência total
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       14. FOOTER
+  ═══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">🌿 Vida Leve</div>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <strong>Aviso importante:</strong> Os resultados variam de pessoa para pessoa e dependem de fatores individuais como rotina, constância, genética e condições de saúde. Este ebook tem caráter educacional e informativo, e <strong>não substitui avaliação, diagnóstico, tratamento ou acompanhamento de médico, nutricionista, psicólogo ou profissional de educação física</strong>. Consulte sempre um profissional de saúde antes de iniciar qualquer mudança na alimentação ou na prática de atividade física.
+      </div>
+      <div class="footer-copy">
+        © 2026 Vida Leve. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════
+       JAVASCRIPT
+  ═══════════════════════════════════════════════════ -->
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu toggle
+    const navToggle = document.getElementById('navToggle');
+    const navMobileMenu = document.getElementById('navMobileMenu');
+    navToggle.addEventListener('click', () => {
+      navToggle.classList.toggle('open');
+      navMobileMenu.classList.toggle('open');
+    });
+    // Close mobile menu on link click
+    navMobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navToggle.classList.remove('open');
+        navMobileMenu.classList.remove('open');
+      });
+    });
+
+    // Module accordion
+    function toggleModule(header) {
+      const card = header.parentElement;
+      const wasOpen = card.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.module-card').forEach(c => c.classList.remove('open'));
+      // Toggle clicked
+      if (!wasOpen) card.classList.add('open');
+    }
+
+    // FAQ accordion
+    function toggleFaq(question) {
+      const item = question.parentElement;
+      const wasOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      // Toggle clicked
+      if (!wasOpen) item.classList.add('open');
+    }
+
+    // Scroll animations (Intersection Observer)
+    const fadeElements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    fadeElements.forEach(el => observer.observe(el));
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const offset = 70;
+          const position = target.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top: position, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
